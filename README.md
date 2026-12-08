@@ -1,33 +1,64 @@
-# <img width="277" height="129" alt="Untitled206_20250903161410" src="https://github.com/user-attachments/assets/98b02503-4682-48e2-ac6e-3c2c041f5335" />
+ 
+<div align="center">
 
-### Hello, I'm NotMonk!
-I made mod's and software for Gorilla Tag
-#
+<img width="277" src="https://github.com/user-attachments/assets/ffb5efd0-8bf3-440b-93a0-c1b3fe86a16a" alt="NotMonk" />
 
-Currently Learning:
+**Developer • Modder**
 
-[![os](https://skillicons.dev/icons?i=java)](https://skillicons.dev)
+I create mods, tools, and software mostly for *Gorilla Tag*
 
-Languages and Platforms I Use:
+[Discord](https://nmv.skyehub.org) · [GTag.lol](https://gtag.lol/notmonk) · [Menu Discord](https://discord.gg/qAW5Py7p4f)
 
-[![LanguagesAndPlatforms](https://skillicons.dev/icons?i=cs,python,html,discord,discordbots,github,visualstudio,vscode,unity,dotnet,blender)](https://skillicons.dev)
+</div>
 
-OS' I've Used:
+---
+<div align="center">
+        
+### Currently Learning
 
-[![os](https://skillicons.dev/icons?i=windows,mint,debian,ubuntu)](https://skillicons.dev)
+[![Java](https://skillicons.dev/icons?i=java)](https://skillicons.dev)
 
-###### CURRENT: Windows
+### Languages & Technologies
 
-Current Discord Acticity:
+[![My Skills](https://skillicons.dev/icons?i=cs,python,java,html,dotnet,discord,github,visualstudio,vscode,unity,blender)](https://skillicons.dev)
+
+### Operating Systems
+
+[![Operating Systems](https://skillicons.dev/icons?i=windows,mint,debian,ubuntu)](https://skillicons.dev)
+
+**Currently running:** Windows 11
+
+Switching to:
+
+[![Operating Systems](https://skillicons.dev/icons?i=arch)](https://skillicons.dev)
+
+###### CatchyOS
+
+</div>
+
+---
+
+<div align="center">
+
+### Discord Presence
 
 [![Discord Presence](https://lanyard.cnrad.dev/api/1345463716631679078?bg=4e1499&showDisplayName=true)](https://discord.com/users/1345463716631679078)
-#
 
-### Links!
-[Main Discord](https://nmv.skyehub.org)
+</div>
 
-[ALT LINK!](https://discord.gg/cm87RBuApg)
-        
-[GTAG.LOL](https://gtag.lol/notmonk)
-#
+---
 
+<div align="center">
+
+### Find Me
+
+**Main Discord:** https://nmv.skyehub.org
+
+**Menu Discord:** https://discord.gg/qAW5Py7p4f
+
+**GTag.lol:** https://gtag.lol/notmonk
+
+
+*Sub 2 NotMonk!*
+
+</div>
