@@ -40,6 +40,30 @@ Switching to:
 
 <div align="center">
 
+### About Me
+
+I like to code, mainly in C# and *SOME* python.
+
+I joined Gorilla Tag in 2023 and started modding in early 2024
+
+I stared learning code around early 2025
+
+My favorite games are:
+
+*Gorilla Tag*
+
+*Doki Doki Literature Club*
+
+*Class of '09*
+
+*Watch_Dogs 2*
+
+</div>
+
+---
+
+<div align="center">
+
 ### Discord Presence
 
 [![Discord Presence](https://lanyard.cnrad.dev/api/1345463716631679078?bg=4e1499&showDisplayName=true)](https://discord.com/users/1345463716631679078)
