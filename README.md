@@ -24,15 +24,9 @@ I create mods, tools, and software mostly for *Gorilla Tag*
 
 ### Operating Systems
 
-[![Operating Systems](https://skillicons.dev/icons?i=windows,mint,debian,ubuntu)](https://skillicons.dev)
+[![Operating Systems](https://skillicons.dev/icons?i=windows,mint,debian,ubuntu,arch)](https://skillicons.dev)
 
-**Currently running:** Windows 11
-
-Switching to:
-
-[![Operating Systems](https://skillicons.dev/icons?i=arch)](https://skillicons.dev)
-
-###### CatchyOS
+**Currently running:** CachyOS
 
 </div>
 
